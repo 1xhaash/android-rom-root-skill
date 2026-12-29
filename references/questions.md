@@ -2,65 +2,67 @@
 
 Two short rounds. One decision per message. Use the interactive question tool when available; otherwise short numbered options.
 
+## Language — always the first message
+> "Would you like me to continue in **English** or **Arabic**? (عربي ولا إنجليزي؟)"
+Honor the choice for the whole session: speak to the user in that language. This file stays in English; when the user picks Arabic, translate the questions below (same options, same order).
+
 ## Rules
 - **Recommendation AFTER the answer, never inside the question.** Don't mark options with ⭐.
-- Always end with the escape: "مش متأكد — رشّحلي" / "Not sure — recommend one".
+- Always end with the escape: "Not sure — recommend one".
 - Don't re-ask what the phone state or the conversation already told you.
-- No conditional questions upfront: ask priority only after a ROM path is chosen; ask data only when both paths exist.
+- No conditional questions upfront: ask the priority only after a ROM path is chosen; ask about data only when both paths exist.
 - Plain words, one short line of context before each question.
 
 ## Round 1 — the goal
 Before anything technical, make sure a PC + USB cable are nearby if flashing will be involved:
-> "تمام، قبل ما نبدأ: معاك كمبيوتر وكابل USB قريبين منك؟ (هنحتاجهم لو هنفلش)"
+> "Alright — before we start: do you have a PC and a USB cable near you? (We'll need them if we're going to flash.)"
 
 Then, adapted to the phone:
 
 **Unmodified phone:**
-> "تحب أعمل إيه في موبايلك؟"
-> 1. أركّب روم مخصص (بيغيّر النظام كله)
-> 2. روّت بس (على النظام الحالي)
-> 3. الاتنين (روم + روت)
-> 4. مش فاهم الفرق — اشرحلي باختصار
+> "What would you like to do with your phone?"
+> 1. Install a custom ROM (replaces the whole system)
+> 2. Root only (keep the current system)
+> 3. Both (ROM + root)
+> 4. I don't get the difference — explain it briefly
 
 **Already on a custom ROM:**
-> "جهازك عليه <ROM / أندرويد>، وتحديثات الفرع ده <مستمرة / خلصت>. عايز إيه؟"
-> 1. أحدّثه لأحدث نسخة — غالباً من غير مسح بيانات
-> 2. غيّر الروم لواحد تاني (محتاج مسح واسترجاع)
-> 3. أخفي الروت عن تطبيقات معينة (بنك / لعبة / …)
-> 4. أرجّع النظام الأصلي (ستوك)
-> 5. مش متأكد — رشّحلي
-
-**Only if already rooted and nothing else is asked:** skip straight to Mode E or F.
+> "Your phone runs <ROM / Android>, and that branch is <still updated / discontinued>. What do you want?"
+> 1. Update to the newest build — usually keeps your data
+> 2. Switch to a different ROM (needs wipe + restore)
+> 3. Hide root from specific apps (bank / game / …)
+> 4. Go back to stock
+> 5. Not sure — recommend one
 
 ## Round 2 — one question at a time, only what's still missing
-- **Priority (only for ROM modes) — rank, don't single-pick:**
-> "رتّبلي بالأهمية من 1 لـ 3: (أ) أخف وأسرع وثابت · (ب) أحدث أندرويد · (ج) أكتر مزايا وتخصيص."
+- **Priority (ROM modes only) — rank, don't single-pick:**
+> "Rank these from most to least important (1-3): (a) lighter/faster/stable · (b) newest Android · (c) most features & customization."
 - **Data (only if both keep and wipe paths exist):**
-> "نحافظ على بياناتك (ترقية بدون مسح) ولا عادي مسح كامل واسترجاع من الباك أب؟"
+> "Keep your data (upgrade without wiping), or is a clean wipe + restore from backup fine?"
 - **Root reason (only if root wanted & not rooted):**
-> "عايز الروت ليه؟ (منع إعلانات / باك أب كامل / تسجيل مكالمات / أتمتة / تعلم)"
+> "What do you want root for? (ad-blocking / full backups / call recording / automation / learning)"
 - **Hide from which apps (Mode E):**
-> "قولي أسماء التطبيقات اللي بترفض تشتغل أو بتشك في الروت (بنك، InstaPay، لعبة…) — وأنا أظبط الإخفاء ليها."
-- **Closing details (one short message, only once):**
-  - أهم حاجة في بياناتك (واتساب؟ صور؟ جهات اتصال؟) وهنحط الباك أب فين (كمبيوتر / هارد / كلاود)
-  - بتعرف تستخدم ADB/fastboot أصلاً؟ الفون هو اليومي بتاعك؟
-  - روم معين في دماغك؟ (اختياري)
+> "Tell me which apps refuse to run or look for root (bank, InstaPay, game…) — I'll set the hiding up for them."
+- **Closing details (one short message, once):**
+  - What data matters most (WhatsApp? photos? contacts?) and where backups should go (PC / external drive / cloud)
+  - Have you used ADB/fastboot before? Is this your daily phone?
+  - Any ROM you already have in mind? (optional)
 
 ## Answer normalization
 | User says | Do this |
 |---|---|
-| "اعملها / كمل / تمام" | Confirm the option you already proposed and move on. If nothing was proposed, re-ask the goal once. |
-| "مش عارف / براحتك / شوف إنت" | Give ONE recommendation + one line why, then yes/no. |
+| "do it / go on / ok" | Confirm the option you already proposed and move on. If nothing was proposed, re-ask the goal once. |
+| "not sure / you decide" | Give ONE recommendation + one line why, then yes/no. |
 | A number + extra text | Use the number; keep the extra text as constraints. |
-| Skips a question twice | Rephrase simpler: "المهم عندك إيه: كذا ولا كذا؟" |
-| Free text in Arabic/English | Normalize to the closest option and confirm: "يعني اللي فهمته: X — صح؟" |
+| Skips a question twice | Rephrase simpler: "What matters more to you: this or that?" |
+| Free text in any language | Normalize to the closest option and confirm: "So what I understood is: X — right?" |
 
 ## ROM choice (after research)
 If 2+ ROMs are viable:
 | # | ROM | Android | Last build | Status | GApps | Style | Pros | Cons / known bugs |
 |---|---|---|---|---|---|---|---|---|
-1. One line context: "دي الرومات اللي لسه بتتحدث لجهازك:"
-2. Ask: **"عايز انهي واحد؟ اديني رقمه (أو قولي اشرح واحد منهم)."**
+1. One line of context: "These are the ROMs still being built for your phone:"
+2. Ask: **"Which one do you want? Reply with its number (or tell me to explain one)."**
 3. Details request → short answer (features, wipe needed? install overview), then ask again.
 4. Unsure → recommend one + yes/no.
-5. Only after they pick → build the Phase 5 plan for that ROM.
+5. Only after they pick → build the plan for that ROM.

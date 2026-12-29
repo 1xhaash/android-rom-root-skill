@@ -1,19 +1,19 @@
 # Risk disclosure (show before approval)
 
-Show these grouped, device-specific first, translated to the user's language. End with the one-line summary.
+Translate to the user's language and show these grouped, device-specific first. End with the one-line summary.
 
-## يتأكد (almost certain)
-- **مسح البيانات:** فتح البوت لودر / format بيمسح كل حاجة (ويمكن الـ eSIM) — شيل كارت الميموري.
-- **الضمان:** بيلغي غالباً. سامسونج: Knox بيروح نهائياً. شاومي: انتظار فتح (≈168 ساعة) + شروط المنطقة.
-- **البوت لودر المفتوح:** تحذيرات Verified Boot + أمان أضعف لو الجهاز وقع في ايد حد.
+## Very likely
+- **Full wipe:** unlocking / formatting deletes everything (possibly the eSIM too) — remove the SD card.
+- **Warranty:** normally void. Samsung: Knox is tripped permanently. Xiaomi: unlock wait (~168 h) + regional rules.
+- **Unlocked bootloader:** Verified Boot warnings; weaker protection if the device falls into someone's hands.
 
-## وارد (possible)
-- **التطبيقات الحساسة:** بنوك / Google Wallet / ألعاب / رسائل زي واتساب ممكن ترفض الشغل (Play Integrity) — الإخفاء لعبة قطة وفار ومش مضمون.
-- **Bootloop / بريك:** من ملف غلط أو فيرموير مش مطابق؛ أجهزة الـ anti-rollback بتتبرك لو نزلت فيرموير أقدم.
-- **جودة وكماليات:** Widevine L1→L3 (نيتفليكس HD ينزل)، كاميرا أقل من الستوك، VoLTE/حساسات بجزات، التحديثات يدوية.
+## Possible
+- **Sensitive apps:** banking apps / Google Wallet / some games / messaging apps like WhatsApp may refuse to work (Play Integrity) — hiding is a cat-and-mouse game and never guaranteed.
+- **Bootloop / brick:** from a wrong file or mismatched firmware; anti-rollback devices can hard-brick on a downgrade.
+- **Quality & extras:** Widevine L1→L3 (Netflix HD drops), camera often worse than stock, VoLTE/sensors quirks, updates become manual.
 
-## نادر
-- Bugs معينة في البناء/الروم ده (اكتب اللي لقيته في البحث هنا).
-- الروت: أي تطبيق بتديله صلاحية يقدر يقرأ كل حاجة — دي روت للتطبيقات الموثوقة بس.
+## Rare
+- Specific bugs in this ROM/build (write what the research found here).
+- Root: any app you grant root can read everything — root only for trusted apps.
 
-**خلاصة (<سطر واحد>):** "مفيش ضمان 100% — بس بنعمل باك أب الأول، ولو حاجة باظت بنرجع ستوك."
+**In short (one line):** "No 100% guarantee — but the backup comes first, and if anything breaks we go back to stock."

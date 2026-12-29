@@ -2,15 +2,15 @@
 
 Translate into the user's language and show in full. Nothing is downloaded, unlocked, wiped or flashed until the user explicitly acknowledges it.
 
-> ⚠️ هام — اقرأ قبل ما نكمل:
-> - الدليل ده "كما هو" من غير أي ضمان؛ فك البوت لودر/تركيب روم/روت على **مسؤوليتك** الشخصية.
-> - الخطوات دي ممكن تمسح كل بياناتك وتلغي الضمان، وممكن (نادراً ولكن فعلاً) تخلّي الموبايل ميبوتش ("بريك"). في خطة رجوع جاهزة، بس محدش يقدر يضمن 100%.
-> - **إنت المسؤول** عن جهازك وبياناتك والقوانين والعقود اللي بتطبق عليك. **متعملش ده غير على جهاز انت مالكه.**
-> - **باك أب كامل بيتعمل ويتأكد قبل أي خطوة مدمّرة**، وفيه حاجات ممكن ما ترجعش زي ما كانت (توكنات Authenticator، DRM، eSIM، بيانات جوه تطبيقات).
-> - بعد فك البوت/الروت، تطبيقات ممكن توقف شغل (بنوك، Google Wallet، ألعاب، بعض تطبيقات المحادثات) — الرجوع للستوك ممكن يكون ضروري، وإخفاء الروت مش مضمون.
-> - بموافقتك على الخطة بتأكد إنك: مالك الجهاز، فاهم وقابل المخاطر، عندك باك أب شغال، وإن الأيجنت/المؤلف غير مسؤول عن أي خسارة أو ضرر.
+> ⚠️ Important — read before we continue:
+> - This guide is provided "as is", with no warranty of any kind. Unlocking the bootloader / installing a custom ROM / rooting is **your own responsibility**.
+> - These steps can erase all your data, void your warranty, and can (rarely, but really) leave the phone unable to boot ("brick"). A rollback plan is prepared, but nobody can guarantee 100%.
+> - **You are responsible** for your device, your data, and the laws and contracts that apply to you. **Only do this on a device you own.**
+> - A **full backup is made and verified before any destructive step**; some data may not come back exactly as it was (authenticator tokens, DRM keys, eSIM, data inside apps).
+> - After unlocking/rooting, some apps may stop working (banks, Google Wallet, games, some messaging apps) — returning to stock may be required, and hiding root is never guaranteed.
+> - By approving the plan you confirm that: you own the device, you understand and accept these risks, you have a working backup, and the agent/author is **not liable** for any loss or damage.
 
 **Required acknowledgment (ask explicitly):**
-> "تمام كده؟ اكتب **YES** (أو: موافق وأتحمل المسؤولية) عشان نبدأ."
+> "All good? Reply **YES** (or: I understand and I accept the responsibility) to continue."
 
 No acknowledgment → stop (no downloads, no unlock, no wipe).
